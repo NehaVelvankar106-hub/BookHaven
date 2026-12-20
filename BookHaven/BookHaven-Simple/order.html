@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order a Book | Book Haven</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">Book<span>Haven</span>.</a>
+      <div class="nav-links" style="display:flex">
+        <a href="index.html">Home</a><a href="index.html#books">Books</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="order-wrap">
+    <div class="order-card" >
+      <h1>Book Order Form</h1>
+      <p class="order-sub">Please fill the details to order a book.</p>
+      <form action="thankyou.html" method="get">
+        <label for="name">Customer Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+        <label for="phone">Mobile Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="Enter 10 digit mobile number" pattern="[0-9]{10}" title="Enter 10 digit mobile number" required>
+
+        <label for="book">Select Book</label>
+        <select id="book" name="book" required>
+          <option value="">-- Select Book --</option>
+          <optgroup label="Fiction">
+            <option>The Great Gatsby - ₹150</option>
+            <option>The Alchemist - ₹130</option>
+            <option>1984 - ₹110</option>
+            <option>To Kill a Mockingbird - ₹150</option>
+            <option>The White Tiger - ₹120</option>
+            <option>Harry Potter and the Philosopher&#x27;s Stone - ₹230</option>
+            <option>The Kite Runner - ₹160</option>
+            <option>Life of Pi - ₹140</option>
+          </optgroup>
+          <optgroup label="Classic">
+            <option>Pride and Prejudice - ₹180</option>
+            <option>Anne of Green Gables - ₹160</option>
+            <option>Jane Eyre - ₹130</option>
+            <option>Wuthering Heights - ₹120</option>
+            <option>Little Women - ₹150</option>
+            <option>Malgudi Days - ₹90</option>
+            <option>Great Expectations - ₹125</option>
+          </optgroup>
+          <optgroup label="Mystery">
+            <option>Sherlock Holmes - ₹120</option>
+            <option>The Hound of the Baskervilles - ₹110</option>
+            <option>Murder on the Orient Express - ₹140</option>
+            <option>And Then There Were None - ₹135</option>
+            <option>The Da Vinci Code - ₹170</option>
+            <option>Gone Girl - ₹190</option>
+          </optgroup>
+          <optgroup label="Educational">
+            <option>Learning Made Easy - ₹100</option>
+            <option>Let Us C - ₹140</option>
+            <option>Python Crash Course - ₹350</option>
+            <option>Data Structures Using C - ₹160</option>
+            <option>Concise General Knowledge - ₹90</option>
+          </optgroup>
+          <optgroup label="Marathi">
+            <option>Shyamchi Aai - ₹60</option>
+            <option>Mrityunjay - ₹180</option>
+            <option>Chhava - ₹220</option>
+            <option>Batatyachi Chal - ₹70</option>
+            <option>Swami - ₹130</option>
+            <option>Yayati - ₹120</option>
+          </optgroup>
+          <optgroup label="Self-help">
+            <option>Atomic Habits - ₹250</option>
+            <option>Rich Dad Poor Dad - ₹130</option>
+            <option>Ikigai - ₹120</option>
+            <option>Wings of Fire - ₹100</option>
+          </optgroup>
+          <optgroup label="Kids">
+            <option>Panchatantra Stories - ₹60</option>
+            <option>Diary of a Wimpy Kid - ₹130</option>
+            <option>Tales of Birbal - ₹55</option>
+          </optgroup>
+        </select>
+
+        <label for="qty">Quantity</label>
+        <input id="qty" name="qty" type="number" min="1" max="5" value="1" required>
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3" placeholder="Enter your full address with city and pincode" required></textarea>
+
+        <label for="pay">Payment Mode</label>
+        <select id="pay" name="pay" required>
+          <option value="">-- Select Payment Mode --</option>
+          <option>Cash on Delivery</option>
+          <option>UPI on Delivery</option>
+        </select>
+
+        <p class="price-line">Total Amount = Book Price × Quantity (we will confirm it on call).</p>
+        <button class="btn order-btn" type="submit">Place Order</button>
+      </form>
+    </div>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="index.html">Book<span>Haven</span>.</a><p>Give Books a Second Life! © 2026 Book Haven</p><a href="index.html#books">Browse Books</a></div></footer>
+</body>
+</html>
